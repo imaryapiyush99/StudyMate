@@ -2,6 +2,10 @@
 
 **Ask your notes. See the source.**
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://studymate-rag.streamlit.app/)
+
+**Live Demo:** [https://studymate-rag.streamlit.app/](https://studymate-rag.streamlit.app/)
+
 StudyMate is a Streamlit-based Retrieval-Augmented Generation (RAG) study assistant that answers questions strictly from your uploaded PDF notes and displays the exact source passages, page numbers, and similarity scores alongside every reply.
 
 ---
@@ -88,13 +92,9 @@ python smoke_test.py
 
 ---
 
-## Deploying to Streamlit Community Cloud
+## Deployment (Streamlit Community Cloud)
 
-1. Push your repository to GitHub (keep `.streamlit/secrets.toml` and `.env` untracked).
-2. On [share.streamlit.io](https://share.streamlit.io/), click **Create app** and select `app.py` as the main file path.
-3. Under **Advanced settings**:
-   - Choose **Python 3.12** (recommended for `faiss-cpu` and `torch` wheels).
-   - Paste your `GROQ_API_KEY` and `GEMINI_API_KEY` into **Secrets** in TOML format.
+Live app: [https://studymate-rag.streamlit.app/](https://studymate-rag.streamlit.app/)
 
 ---
 
@@ -110,3 +110,4 @@ python smoke_test.py
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
