@@ -1,0 +1,20 @@
+[theme]
+base = "light"
+primaryColor = "#B44527"
+backgroundColor = "#F2E8D3"
+secondaryBackgroundColor = "#EADBC0"
+textColor = "#1F1812"
+font = "sans serif"
+borderColor = "#D8C9AE"
+showSidebarBorder = true
+greenColor = "#2E5240"
+greenBackgroundColor = "#D8DEC8"
+yellowColor = "#1F1812"
+yellowBackgroundColor = "#EED5C4"
+blueColor = "#1F1812"
+blueBackgroundColor = "#EADBC0"
+redColor = "#B44527"
+redBackgroundColor = "#EED5C4"
+
+[theme.sidebar]
+headingFontSizes = ["2.15rem"]
